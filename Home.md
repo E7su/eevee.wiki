@@ -1,6 +1,8 @@
 # Welcome to the eevee wiki!
 ![](https://github.com/E7su/eevee/blob/master/screen/eevee_6.png?raw=true)
 
+
+
 # eazyBI Front
 ![](https://github.com/E7su/eevee/blob/master/screen/plot.png?raw=true)
 
@@ -12,6 +14,8 @@
 
 
 ![](https://ivanteevka.hh.ru/photo/468668061.jpeg?t=1483954118&h=FCu0-U0_DP1CHJzXlOtt1A)
+
+
 
 # Architecture
 ![](https://ivanteevka.hh.ru/photo/467786455.png?t=1483954118&h=qsbSp9ybI4TyLAsg4m4rjA)
