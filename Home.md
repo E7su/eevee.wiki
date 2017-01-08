@@ -4,7 +4,7 @@
 
 ## eazyBI Front
 ![](https://ivanteevka.hh.ru/photo/468668061.jpeg?t=1483954118&h=FCu0-U0_DP1CHJzXlOtt1A)
-
+![](https://github.com/E7su/eevee/blob/master/screen/productivity.png?raw=true)
 ![](https://ivanteevka.hh.ru/photo/469510592.png?t=1483954118&h=3SSr3-mt7ES6sAPucjGpyw)
 
 ## Architecture
